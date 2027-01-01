@@ -1,0 +1,35 @@
+:root{--bg:#101514;--panel:#161d1b;--line:#2a3532;--ink:#e6ece9;--dim:#a2b0ab;--em:#79c4a0;--h:"Bricolage Grotesque",system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif;overflow-wrap:break-word}
+a{color:var(--em)}:focus-visible{outline:2px solid var(--em);outline-offset:3px}
+h1,h2,h3{font-family:var(--h);line-height:1.12;margin:0 0 .6em}h1{font-size:clamp(3rem,9vw,6rem);letter-spacing:-.03em;margin-bottom:.15em}h2{font-size:clamp(1.6rem,3vw,2.1rem)}h3{font-size:1.35rem}h4{margin:1em 0 .2em}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:9;background:var(--bg)}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;min-height:64px}
+.brand{font:700 1.15rem var(--h);color:var(--ink);text-decoration:none}
+nav{display:flex;gap:22px}nav a{color:var(--dim);text-decoration:none;font-size:.93rem}nav a:hover{color:var(--ink)}#menu{display:none}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:64px;align-items:center;padding:96px 0}
+.hero>div>p{max-width:60ch;color:var(--dim)}.hero .aka{color:var(--ink);font-size:1.25rem}.hero .head{color:var(--em);font-weight:500}
+.actions,.socials{display:flex;flex-wrap:wrap;gap:12px}
+.btn,.social,#menu{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:9px 16px;background:none;color:var(--ink);font:500 .92rem inherit;text-decoration:none}
+a.btn:hover,.social:hover{border-color:var(--em)}.solid{background:var(--em);border-color:var(--em);color:#0c1311}button:disabled{color:var(--dim);border-style:dashed}
+figure{margin:0;background:var(--panel);border:1px solid var(--line);padding:32px;border-radius:4px}
+figcaption{margin-bottom:24px;color:var(--dim)}figcaption b{color:var(--ink);font-family:var(--h)}
+figure i{display:block;height:9px;width:55%;background:var(--line);margin:16px 0}figure i:nth-of-type(even){width:38%}
+mark{display:block;background:#79c4a026;color:var(--em);border-left:3px solid var(--em);padding:10px 14px;font:600 1.4rem ui-monospace,monospace}
+figure a{display:block;margin-top:24px}small,.note{color:var(--dim);font-size:.85rem}
+section{display:grid;grid-template-columns:1fr 2fr;gap:40px;padding:72px 0;border-top:1px solid var(--line)}section>div{min-width:0}section.wide{display:block}
+dl{margin:0}dl div{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:14px 0;border-bottom:1px solid var(--line)}dt{font-weight:600}dd{margin:0;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:26px;margin-bottom:28px}.grid .card{margin:0}
+.lead{grid-column:1/-1;border-top:3px solid var(--em);padding:36px}.lead h3{font-size:2.4rem}
+.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--dim);font-size:.9rem}.status{color:var(--em);border:1px solid var(--line);border-radius:4px;padding:0 8px}
+summary{cursor:pointer;color:var(--em)}.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0}.tags li{font-size:.8rem;border:1px solid var(--line);border-radius:4px;padding:1px 8px;color:var(--dim)}
+.links{list-style:none;margin:0;padding:0}.links li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}.links span{color:var(--dim)}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--dim)}
+@media(max-width:860px){.hero,section,.grid{grid-template-columns:minmax(0,1fr)}.hero{padding:56px 0;gap:32px}section{padding:52px 0;gap:8px}
+.js #menu{display:inline-flex}.js nav{display:none;width:100%;flex-direction:column;padding-bottom:16px;gap:12px}.js nav.open{display:flex}nav{flex-wrap:wrap}}
+@media(max-width:560px){dl div{grid-template-columns:1fr;gap:2px}.card,.lead{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(min-width:861px){#menu{display:none}}
